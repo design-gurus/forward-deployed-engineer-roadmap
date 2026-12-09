@@ -1,0 +1,62 @@
+# Forward Deployed Engineer Roadmap
+
+> Every lesson of the FDE interview in order, step by step, with Anthropic and Google FDE tracks. A free list from DesignGurus.io, in plain Markdown, with no account required.
+
+## Sections
+
+- [Who Is a Forward Deployed Engineer?](https://github.com/design-gurus/forward-deployed-engineer-roadmap#who-is-a-forward-deployed-engineer)
+- [How the Interview Loop Maps to This Roadmap](https://github.com/design-gurus/forward-deployed-engineer-roadmap#how-the-interview-loop-maps-to-this-roadmap)
+- [How to Use This Roadmap](https://github.com/design-gurus/forward-deployed-engineer-roadmap#how-to-use-this-roadmap)
+- [Step 0: Start Here](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-0-start-here)
+- [Step 1: What a Forward Deployed Engineer Does](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-1-what-a-forward-deployed-engineer-does)
+- [Step 2: Discovery and Scoping](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-2-discovery-and-scoping)
+- [Step 3: Decomposition Patterns](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-3-decomposition-patterns)
+- [Step 4: Decomposition Problem Bank](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-4-decomposition-problem-bank)
+- [Step 5: The Learning Round](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-5-the-learning-round)
+- [Step 6: The Re-engineering Round](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-6-the-re-engineering-round)
+- [Step 7: Practical Coding](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-7-practical-coding)
+- [Step 8: Applied AI Systems for Customers](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-8-applied-ai-systems-for-customers)
+- [Step 9: The Take-Home Project](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-9-the-take-home-project)
+- [Step 10: Project Deep Dives and Presentations](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-10-project-deep-dives-and-presentations)
+- [Step 11: Behavioral Questions for Customer Work](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-11-behavioral-questions-for-customer-work)
+- [Step 12: Company Loops and Mock Interviews](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-12-company-loops-and-mock-interviews)
+- [Step 13: Final Exam](https://github.com/design-gurus/forward-deployed-engineer-roadmap#step-13-final-exam)
+- [Company Track: Anthropic](https://github.com/design-gurus/forward-deployed-engineer-roadmap#company-track-anthropic)
+- [Company Track: Google](https://github.com/design-gurus/forward-deployed-engineer-roadmap#company-track-google)
+- [Free Reading](https://github.com/design-gurus/forward-deployed-engineer-roadmap#free-reading)
+- [FAQ](https://github.com/design-gurus/forward-deployed-engineer-roadmap#faq)
+
+## Related free guides
+
+- [Grokking System Design](https://github.com/design-gurus/grokking-system-design): 30 patterns, 59 question walkthroughs, 35 cheat sheets, and guides for 122 companies.
+- [Grokking Coding Interview](https://github.com/design-gurus/grokking-coding-interview): The 41 coding patterns and how to recognize each one in a new problem.
+- [Grokking AI System Design](https://github.com/design-gurus/grokking-ai-system-design): Building blocks and design questions for machine learning, LLM, and agent design rounds.
+- [Design Patterns](https://github.com/design-gurus/design-patterns): The 22 Gang of Four patterns and more than 60 system design patterns.
+- [Best System Design Resources](https://github.com/design-gurus/best-system-design-resources): Courses, books, papers, and videos, sorted by level.
+- [Best System Design Courses](https://github.com/design-gurus/best-system-design-courses): System design courses compared by format, depth, and level.
+- [System Design Numbers](https://github.com/design-gurus/system-design-numbers): Latency numbers, availability tables, traffic formulas, and ten worked capacity estimations.
+- [API Design Interview](https://github.com/design-gurus/api-design-interview): A six-step method for the API design round, the core concepts, and eight question walkthroughs.
+- [Frontend System Design Interview](https://github.com/design-gurus/frontend-system-design-interview): The client side of system design: rendering, state, caching, performance, and eight question walkthroughs.
+- [Mobile System Design Interview](https://github.com/design-gurus/mobile-system-design-interview): System design for iOS and Android engineers: offline sync, caching, push, performance, and eight question walkthroughs.
+- [Microservices Interview Questions](https://github.com/design-gurus/microservices-interview-questions): About 100 questions with short model answers, from service boundaries to sagas and migration.
+- [Concurrency Interview](https://github.com/design-gurus/concurrency-interview): Core concepts and nine classic problems solved in Java, Python, and Go.
+- [DevOps and SRE Interview](https://github.com/design-gurus/devops-sre-interview): The loop round by round: troubleshooting, Linux and networking, SRE system design, and incident response.
+- [Data Engineering Interview](https://github.com/design-gurus/data-engineering-interview): SQL, data modeling, and pipeline design rounds, with six pipeline design walkthroughs.
+- [Forward Deployed Engineer Interview](https://github.com/design-gurus/forward-deployed-engineer-interview): The forward deployed engineer loop, the decomposition round, and the loops at five companies.
+- [Solutions Architect Interview](https://github.com/design-gurus/solutions-architect-interview): Architecture design, customer discovery, and presentation rounds, with loops at five cloud and data companies.
+- [Staff Engineer Interview](https://github.com/design-gurus/staff-engineer-interview): What changes at staff level: the loop, system design at staff scope, the project deep dive, and down-leveling.
+- [Engineering Manager Interview](https://github.com/design-gurus/engineering-manager-interview): The manager loop round by round: people management, project retrospective, behavioral, and system design for managers.
+- [Amazon Leadership Principles](https://github.com/design-gurus/amazon-leadership-principles): All 16 principles with interview questions, sample answers, and how the Amazon loop works.
+- [Software Engineer Levels](https://github.com/design-gurus/software-engineer-levels): Engineering ladders at 17 companies, how levels map across them, and what interviews expect at each level.
+- [Google Interview Guide](https://github.com/design-gurus/google-interview-guide): The whole Google loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Meta Interview Guide](https://github.com/design-gurus/meta-interview-guide): The whole Meta loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Amazon Interview Guide](https://github.com/design-gurus/amazon-interview-guide): The whole Amazon loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Microsoft Interview Guide](https://github.com/design-gurus/microsoft-interview-guide): The whole Microsoft loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Apple Interview Guide](https://github.com/design-gurus/apple-interview-guide): The whole Apple loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Netflix Interview Guide](https://github.com/design-gurus/netflix-interview-guide): The whole Netflix loop: process, coding, system design, behavioral, levels, and a question bank.
+- [OpenAI Interview Guide](https://github.com/design-gurus/openai-interview-guide): The whole OpenAI loop: process, coding, system design, behavioral, levels, and a question bank.
+- [Anthropic Interview Guide](https://github.com/design-gurus/anthropic-interview-guide): The whole Anthropic loop: process, coding, system design, behavioral, levels, and a question bank.
+
+## Optional
+
+- [Course on DesignGurus.io](https://www.designgurus.io/course/grokking-the-forward-deployed-engineer-interview): The main course behind this list.
